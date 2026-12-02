@@ -143,6 +143,7 @@ footer{background:#09130C;border-top:5px solid #B2312E;padding:38px 20px;margin:
 @media(max-width:699px){nav .wrap{flex-direction:column;gap:9px}nav ul{justify-content:center;gap:0}nav ul a{padding:7px 8px;font-size:.76rem}nav .brand{font-size:1.15rem}.hero{min-height:570px;padding:82px 16px 140px}.hero h1{font-size:3.4rem}.hero p.tag{font-size:1rem}.hero .btn{font-size:.9rem;padding:13px 18px}.season-label{font-size:.62rem;letter-spacing:.17em}.hero-note{font-size:.9rem}section{padding:42px 0}section h2{font-size:1.9rem}.club{padding:26px 16px}#porchPostApproved{grid-template-columns:1fr}.card .body{padding:21px}.falling-leaves i:nth-child(n+5){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.falling-leaves{display:none}}
 
+@media(max-width:699px){nav a.kids-link{font-size:.95rem !important;font-weight:700;background:#F2B441;color:#0F2118 !important;border-radius:999px;padding:7px 14px !important}}
 </style>
 </head>
 <body>
@@ -156,7 +157,7 @@ footer{background:#09130C;border-top:5px solid #B2312E;padding:38px 20px;margin:
       <li><a href="#music">Music</a></li>
       <li><a href="#creations">Creations</a></li>
       <li><a href="#club">Giveaway Club</a></li>
-      <li><a href="#porch-post">Porch Post</a></li> <li><a href="https://thetwistedporch.com/kids.html">Kids Corner</a></li>
+      <li><a href="#porch-post">Porch Post</a></li> <li><a class="kids-link" href="https://thetwistedporch.com/kids.html">Kids Corner</a></li>
     </ul>
   </div>
 </nav>
@@ -203,14 +204,13 @@ footer{background:#09130C;border-top:5px solid #B2312E;padding:38px 20px;margin:
     <h2>From the Porch</h2>
     <p class="lead">What I have been up to - books, games, prints, music, and whatever has caught my eye lately.</p>
     <div class="grid">
-      <article class="card">
+      <article class="card">         <div class="body">           <p class="meta">November 18, 2026</p>           <h3>A big week on the porch</h3>           <p>Bramble Bear and the Busy Little Bee, the second Bramble book, comes out this Saturday, November 21. It goes live on Amazon Friday night at 7. Monica and I have been getting the word out. I left a flyer at Grillo's, and Monica's sharing it in homeschool groups. In this one, Little Bee introduces Bramble to her friends, and each friend helps him spell a new word out loud. BEE, BEAR, FOX, LOG, BUG, SUN, TREE, HONEY, HOME.</p>           <p>I also took a little Christmas pickle ornament into Grillo's this week. It's a pickle in a Santa hat and sunglasses, lounging in a beach chair. I pitched them on 100 of them for Christmas, and the folks I talked to were real excited about it. We're waiting to hear back from HR. If it goes through, every bit of it goes toward Monica's dental work.</p>           <div style="display:flex; gap:10px;">             <img src="assets/grillos-ornament-merry-christmas.jpg" alt="Christmas pickle ornament that says Merry Christmas" style="flex:1; min-width:0; aspect-ratio:1/1; object-fit:cover; border-radius:10px;">             <img src="assets/grillos-ornament-feliz-navidad.jpg" alt="Christmas pickle ornament that says Feliz Navidad" style="flex:1; min-width:0; aspect-ratio:1/1; object-fit:cover; border-radius:10px;">           </div>           <p>And Monica turned 53 this weekend. We had tacos and cake with Milo and Arika, and I even made her a birthday message in Dillraiser's voice.</p>           <p>The Kids Corner is ready for the little ones too, with the Star Catcher game and the spelling game with Little Bee. Come take a look around.</p>         </div>       </article><article class="card">
         <div class="body">
           <p class="meta">October 26, 2026</p>
           <h3>Welcome to the Porch</h3>
           <p>This is the new corner of the site where I will share what I am working on - new books and games, prints coming out of the workshop, music, and current topics I am thinking about. Check back here for the latest, and join the Giveaway Club below so you do not miss a monthly drawing.</p>
         </div>
-      </article>
-            <article class="card">         <div class="body">           <p class="meta">November 18, 2026</p>           <h3>A big week on the porch</h3>           <p>Bramble Bear and the Busy Little Bee, the second Bramble book, comes out this Saturday, November 21. It goes live on Amazon Friday night at 7. Monica and I have been getting the word out. I left a flyer at Grillo's, and Monica's sharing it in homeschool groups. In this one, Little Bee introduces Bramble to her friends, and each friend helps him spell a new word out loud. BEE, BEAR, FOX, LOG, BUG, SUN, TREE, HONEY, HOME.</p>           <p>I also took a little Christmas pickle ornament into Grillo's this week. It's a pickle in a Santa hat and sunglasses, lounging in a beach chair. I pitched them on 100 of them for Christmas, and the folks I talked to were real excited about it. We're waiting to hear back from HR. If it goes through, every bit of it goes toward Monica's dental work.</p>           <div style="display:flex; gap:10px;">             <img src="assets/grillos-ornament-merry-christmas.jpg" alt="Christmas pickle ornament that says Merry Christmas" style="flex:1; min-width:0; aspect-ratio:1/1; object-fit:cover; border-radius:10px;">             <img src="assets/grillos-ornament-feliz-navidad.jpg" alt="Christmas pickle ornament that says Feliz Navidad" style="flex:1; min-width:0; aspect-ratio:1/1; object-fit:cover; border-radius:10px;">           </div>           <p>And Monica turned 53 this weekend. We had tacos and cake with Milo and Arika, and I even made her a birthday message in Dillraiser's voice.</p>           <p>The Kids Corner is ready for the little ones too, with the Star Catcher game and the spelling game with Little Bee. Come take a look around.</p>         </div>       </article>       <article class="card">         <div class="body">           <p class="meta">October 26, 2026</p>           <h3>Project Porch Light — what I'm building</h3>
+      </article><article class="card">         <div class="body">           <p class="meta">October 26, 2026</p>           <h3>Project Porch Light — what I'm building</h3>
         <p>I'm building camera-free sensing to help families support older adults and people with disabilities, especially in private places like bathrooms, where a camera doesn't belong. It's in testing now — movement sensing is working in the room, but reliable fall detection is not proven yet. I put the full, honest status on a dedicated page so you can follow it as it goes. <a href="porch-light.html">See the progress →</a></p>
         </div>
       </article>
@@ -222,8 +222,6 @@ footer{background:#09130C;border-top:5px solid #B2312E;padding:38px 20px;margin:
     <div class="club">
       <h2>🎁 The Giveaway Club</h2>
       <p>One free handmade giveaway every month. Winners announced on the YouTube channel. No spam — just the good stuff.</p>
-    <img src="assets/print-keychain.png" alt="Sam-Sam ghost keychain, an example of a handmade Giveaway Club prize" style="width:100%; max-width:320px; height:auto; display:block; margin:20px auto 8px; border-radius:16px;">
-      <p class="fine" style="text-align:center;">Handmade prizes like this</p>
       <iframe title="Join the Giveaway Club" width="100%" height="500" src="https://f385187f.sibforms.com/v2/serve/MUIFAIMX2J_L5FTTC2wN_Qoi7K_cIzBwmcR6Kx3p8A_2zRr910qxo-zVTuuBR5SB-AaALKZAloX9J_RDRCU0wJHBLF8RHs9m_Etb8WS4IUNnm6B_tJ8Kqw-t-rbU0GYAAw0_RGZki4oVqRclU4sREvTfgcurgVNdS8CMxP7GcKVG6-wCrGKAGSjNDLraNGpj-zswx8gObIb4hIe25g==" frameborder="0" scrolling="auto" allowfullscreen style="display: block;margin-left: auto;margin-right: auto;max-width: 100%;border-radius:12px;"></iframe>
 <p class="fine">Tip: check your spam folder for the welcome email, and mark it "not spam" so you never miss a drawing.</p>
 
@@ -344,7 +342,7 @@ footer{background:#09130C;border-top:5px solid #B2312E;padding:38px 20px;margin:
       <img src="assets/memphis-and-mercy-cover.jpg" alt="Memphis &amp; Mercy album artwork — a mother reading the Bible with her little boy">
       <div class="body">
         <h3>Memphis &amp; Mercy — Behind the Music</h3>
-        <p>A lifetime of faith, forgiveness and finding our way home. Hear a preview of “I Laid It Down” and read the illustrated story behind the album, chapter by chapter.</p>
+        <p>A lifetime of faith, forgiveness and finding our way home. Hear a preview of “Mama’s Bible” and read the illustrated story behind the album, chapter by chapter.</p>
         <p><strong>Out December 17, 2026.</strong> <a href="https://distrokid.com/hyperfollow/aarontntalbertson/memphis--mercy" target="_blank" rel="noopener">Pre-save on Spotify</a></p>
         <a class="btn" href="/memphis-and-mercy.html">Hear a preview &amp; read the story</a>
       </div>
