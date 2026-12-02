@@ -6,12 +6,11 @@
 <title>Twisted Creations — Books, Music, Games & Handmade Prints</title>
 <meta name="description" content="Twisted Creations: children's books by Aaron & Monica Albertson, original music, the Bramble Star Catcher game, 3D-printed creations, and a monthly giveaway club."> <meta property="og:title" content="Twisted Creations — Bramble's Comfy Chair"> <meta property="og:description" content="Children's books by Aaron & Monica Albertson, original music, the Bramble Star Catcher game, 3D-printed creations, and a monthly giveaway club."> <meta property="og:image" content="https://thetwistedporch.com/assets/book-bramble-en.jpg"> <meta property="og:url" content="https://thetwistedporch.com/"> <meta property="og:type" content="website"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:image" content="https://thetwistedporch.com/assets/book-bramble-en.jpg">
 <style>
-  /* ===== THANKSGIVING THEME (Nov 2026) — replaces the <style> block ===== */
-  /* Sections #game + #creations: background:#EFD9A4 (warm harvest wheat) */
+  /* ===== CHRISTMAS THEME — replaces the original <style> block ===== */
   :root{
-    --cream:#FBF0D6; --cream2:#FFFBF0; --honey:#9C4A0E; --honey-dark:#6E3200;
-    --ink:#3B2410; --pumpkin:#D96C1E; --pumpkin-dark:#A84E10;
-    --green:#557A2E; --card-shadow:0 4px 18px rgba(90,55,14,.12);
+    --cream:#0F2118; --cream2:#1A3325; --honey:#E9C96B; --honey-dark:#F2B441;
+    --ink:#F4EEDC; --pumpkin:#B2312E; --pumpkin-dark:#7C1F1C;
+    --green:#8CCB84; --card-shadow:0 4px 18px rgba(0,0,0,.55);
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   body{
@@ -21,19 +20,21 @@
   h1,h2,h3{font-family:Georgia,"Times New Roman",serif; color:var(--honey-dark); line-height:1.25;}
   a{color:var(--honey);}
   .wrap{max-width:960px; margin:0 auto; padding:0 20px;}
+
   /* Nav */
-  nav{position:sticky; top:0; z-index:50; background:rgba(251,240,214,.96);
-      border-bottom:2px solid #EAD9B8; backdrop-filter:blur(6px);}
+  nav{position:sticky; top:0; z-index:50; background:rgba(15,33,24,.96);
+      border-bottom:2px solid #2C4A38; backdrop-filter:blur(6px);}
   nav .wrap{display:flex; align-items:center; justify-content:space-between; padding:10px 20px;}
   .brand{font-family:Georgia,serif; font-weight:bold; font-size:1.25rem; color:var(--honey-dark); text-decoration:none;}
   .brand span{color:var(--pumpkin);}
   nav ul{display:flex; gap:4px; list-style:none; flex-wrap:wrap;}
   nav ul a{text-decoration:none; font-size:.85rem; font-weight:600; color:var(--honey);
            padding:8px 10px; border-radius:10px;}
-  nav ul a:active{background:#F7EAD3;}
+  nav ul a:active{background:#2C4A38;}
+
   /* Hero */
   .hero{text-align:center; padding:56px 20px 44px;
-        background:radial-gradient(ellipse at 50% 0%, #FBE7BC 0%, var(--cream) 70%);}
+        background:radial-gradient(ellipse at 50% 0%, #274B35 0%, var(--cream) 70%);}
   .hero h1{font-size:2.6rem; margin-bottom:6px;}
   .hero h1 span{color:var(--pumpkin);}
   .hero p.tag{font-size:1.15rem; color:var(--honey); margin-bottom:22px;}
@@ -42,76 +43,83 @@
        box-shadow:0 4px 0 var(--pumpkin-dark); margin:6px;}
   .btn:active{transform:translateY(2px); box-shadow:0 2px 0 var(--pumpkin-dark);}
   .btn.ghost{background:var(--cream2); color:var(--honey-dark) !important;
-             box-shadow:0 4px 0 #E4D3B3; border:2px solid #EAD9B8;}
+             box-shadow:0 4px 0 #081109; border:2px solid #3D5B4A;}
+
   section{padding:44px 0;}
   section h2{font-size:1.9rem; text-align:center; margin-bottom:8px;}
   section p.lead{text-align:center; color:var(--honey); max-width:640px; margin:0 auto 28px;}
+
   .grid{display:grid; gap:22px; grid-template-columns:1fr;}
   @media(min-width:700px){ .grid.cols3{grid-template-columns:repeat(3,1fr);} .grid.cols2{grid-template-columns:repeat(2,1fr);} }
+
   .card{background:var(--cream2); border-radius:18px; overflow:hidden;
-        box-shadow:var(--card-shadow); border:1px solid #EEDCB4; display:flex; flex-direction:column;}
+        box-shadow:var(--card-shadow); border:1px solid #3D5B4A; display:flex; flex-direction:column;}
   .card img{width:100%; height:auto; display:block; aspect-ratio:16/10; object-fit:cover;}
   .card img.square{aspect-ratio:1/1;}
   .card .body{padding:20px; display:flex; flex-direction:column; gap:10px; flex:1;}
   .card h3{font-size:1.25rem;}
-  .card p{font-size:.95rem; color:#5a4632;}
+  .card p{font-size:.95rem; color:#DDD3B8;}
   .card .body .btn{margin:8px 0 0; text-align:center; font-size:.95rem; padding:12px 20px;}
-  .meta{font-size:.8rem; color:#8a6f4d; font-style:italic;}
+  .meta{font-size:.8rem; color:#A89A70; font-style:italic;}
+
   .pill{display:inline-block; font-size:.72rem; font-weight:800; letter-spacing:.08em;
         padding:5px 12px; border-radius:999px; text-transform:uppercase; align-self:flex-start;}
-  .pill.giveaway{background:#E2EFD6; color:var(--green); border:1px solid #9CCB94;}
-  .pill.display{background:#F5E6CC; color:#7A4A14; border:1px solid #E0BE8A;}
-  .pill.soon{background:#FDEBD3; color:var(--pumpkin-dark); border:1px solid #F3C48D;}
-  .banner{background:var(--honey-dark); color:#F7EAD3; border-radius:20px; padding:32px 24px;
+  .pill.giveaway{background:#1E3A24; color:var(--green); border:1px solid #3E7A4C;}
+  .pill.display{background:#22334A; color:#AEC6E4; border:1px solid #41587A;}
+  .pill.soon{background:#3A2E10; color:#F2B441; border:1px solid #7A5C1C;}
+
+  .banner{background:#203825; border:2px solid var(--pumpkin); color:#F7EFE0; border-radius:20px; padding:32px 24px;
           text-align:center; box-shadow:var(--card-shadow);}
-  .banner h2{color:#FFE9C4;}
-  .banner p{max-width:560px; margin:10px auto 20px; color:#EFDDBE;}
-  .banner .btn{box-shadow:0 4px 0 #3F1D00;}
+  .banner h2{color:#FFE3B3;}
+  .banner p{max-width:560px; margin:10px auto 20px; color:#EFE0C6;}
+  .banner .btn{box-shadow:0 4px 0 #4A1512;}
+
   .club{background:var(--cream2); border:2px dashed var(--pumpkin); border-radius:20px;
         padding:30px 24px; text-align:center; box-shadow:var(--card-shadow);}
   .club h2{margin-bottom:6px;}
   .club form{display:flex; flex-direction:column; gap:12px; max-width:420px; margin:20px auto 0;}
-  .club input[type=email]{padding:14px 16px; border-radius:12px; border:2px solid #E4D3B3;
-                          font-size:1rem; background:#fff;}
+  .club input[type=email]{padding:14px 16px; border-radius:12px; border:2px solid #3D5B4A;
+        font-size:1rem; background:#FFF9F0;}
   .club input[type=email]:focus{outline:none; border-color:var(--pumpkin);}
-  .fine{font-size:.82rem; color:#8a6f4d; margin-top:14px;}
-  footer{background:var(--honey-dark); color:#EFDDBE; text-align:center; padding:28px 20px; margin-top:20px;}
-  footer a{color:#FFD9A0;}
+  .fine{font-size:.82rem; color:#A89A70; margin-top:14px;}
+
+  footer{background:#09130C; border-top:2px solid var(--pumpkin); color:#EFE0C6; text-align:center; padding:28px 20px; margin-top:20px;}
+  footer a{color:#F2B441;}
   footer p{font-size:.88rem; margin:4px 0;}
 
 /* Autumn porch — presentation layer; content and integrations retained. */
-:root{--cream:#f5ead5;--cream2:#fffaf0;--honey:#814321;--honey-dark:#42291e;--pumpkin:#a9441b;--pumpkin-dark:#793115;--card-shadow:0 10px 28px #44291c16}
+:root{--cream:#0F2118;--cream2:#1A3325;--honey:#E9C96B;--honey-dark:#F2B441;--pumpkin:#B2312E;--pumpkin-dark:#7C1F1C;--card-shadow:0 10px 28px rgba(0,0,0,.55)}
 html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{background:radial-gradient(ellipse at 0 15%,#c47d4230,transparent 45%),radial-gradient(ellipse at 100% 60%,#b56a3420,transparent 40%),repeating-linear-gradient(92deg,#fff3 0 1px,transparent 1px 8px),#f5ead5}
-nav{background:#fff8eaeF;border-bottom:1px solid #a6774938;box-shadow:0 2px 20px #4325140d}
-nav ul a:hover{background:#ecd8b8;color:#42291e}
-a:focus-visible,button:focus-visible{outline:3px solid #876b2d;outline-offset:5px}
-.hero{position:relative;isolation:isolate;overflow:hidden;min-height:600px;padding:102px 20px 160px;background:#e7b67b}
+body{background:radial-gradient(ellipse at 0 15%,#274B3530,transparent 45%),radial-gradient(ellipse at 100% 60%,#1A332520,transparent 40%),repeating-linear-gradient(92deg,#fff3 0 1px,transparent 1px 8px),#0F2118}
+nav{background:rgba(15,33,24,.96);border-bottom:1px solid #2C4A38;box-shadow:0 2px 20px rgba(0,0,0,.35)}
+nav ul a:hover{background:#2C4A38;color:#F2B441}
+a:focus-visible,button:focus-visible{outline:3px solid #E9C96B;outline-offset:5px}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:600px;padding:102px 20px 160px;background:radial-gradient(ellipse at 50% 0%,#274B35 0%,#0F2118 70%)}
 .autumn-scene{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
 .hero:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 34%,#fff3d5e8 0%,#fff2d5b0 29%,#fff2d500 65%)}
 .hero .wrap{position:relative;max-width:780px}
-.season-label{text-transform:uppercase;letter-spacing:.23em;font-size:.72rem;font-weight:800;color:#69452b;margin-bottom:18px}
+.season-label{text-transform:uppercase;letter-spacing:.23em;font-size:.72rem;font-weight:800;color:#E9C96B;margin-bottom:18px}
 .hero h1{font-size:clamp(3rem,6.5vw,5.5rem);letter-spacing:-.055em;line-height:1.02;text-shadow:0 2px 25px #fff0cc}
-.hero h1 span{color:#a34422}
-.hero p.tag{max-width:510px;margin:22px auto 26px;color:#523b28;font-size:1.1rem}
-.hero-note{display:block;margin-top:24px;font:italic 1rem Georgia,serif;color:#68472d}
-.btn{border-radius:8px;box-shadow:0 4px 0 #753017,0 9px 20px #75301722;transition:transform .2s,box-shadow .2s;background:#a9441b}
-.btn.ghost{background:#fff9eced;border:1px solid #ad8459;box-shadow:0 4px 0 #b4956b}
-@media(hover:hover){.btn:hover{transform:translateY(-3px);box-shadow:0 7px 0 #753017,0 14px 25px #75301725}.card:hover{transform:translateY(-4px);box-shadow:0 16px 32px #44291c22}}
+.hero h1 span{color:#B2312E}
+.hero p.tag{max-width:510px;margin:22px auto 26px;color:#E9C96B;font-size:1.1rem}
+.hero-note{display:block;margin-top:24px;font:italic 1rem Georgia,serif;color:#F4EEDC}
+.btn{border-radius:8px;box-shadow:0 4px 0 #7C1F1C,0 9px 20px rgba(124,31,28,.25);transition:transform .2s,box-shadow .2s;background:#B2312E}
+.btn.ghost{background:#1A3325;border:1px solid #3D5B4A;box-shadow:0 4px 0 #081109}
+@media(hover:hover){.btn:hover{transform:translateY(-3px);box-shadow:0 7px 0 #7C1F1C,0 14px 25px rgba(124,31,28,.25)}.card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(0,0,0,.55)}}
 section{position:relative;padding:62px 0;scroll-margin-top:20px}
 section h2{font-size:2.2rem;letter-spacing:-.025em}
-section h2:after{content:"";display:block;width:48px;height:3px;background:#b77738;margin:15px auto 16px;border-radius:5px}
-section p.lead{color:#765438}
-.card{border:1px solid #c39c683e;border-radius:12px;transition:transform .25s,box-shadow .25s;background:linear-gradient(135deg,#fffdf6,#fcf4e5)}
+section h2:after{content:"";display:block;width:48px;height:3px;background:#E9C96B;margin:15px auto 16px;border-radius:5px}
+section p.lead{color:#E9C96B}
+.card{border:1px solid #3D5B4A;border-radius:12px;transition:transform .25s,box-shadow .25s;background:#1A3325}
 .card .body{padding:25px}
 .card h3{font-size:1.35rem}
-.meta,.fine{color:#735d45}
-#porch{background:linear-gradient(#fff8e766,#f5ead500)}
+.meta,.fine{color:#A89A70}
+#porch{background:linear-gradient(rgba(26,51,37,.4),rgba(15,33,24,0))}
 #porch .grid{gap:18px}
-#porch .card{border-left:4px solid #b16b35}
-#club{background:radial-gradient(ellipse at 50% 50%,#e6bf7a42,transparent 70%)}
-.club{border:1px solid #b68b52;background:linear-gradient(135deg,#fffdf5,#f6e7c9);box-shadow:0 18px 50px #51302018;position:relative}
-.club:before{content:"HANDMADE • SHARED WITH THANKS";display:block;letter-spacing:.17em;font-size:.65rem;font-weight:800;color:#865323;margin-bottom:20px}
+#porch .card{border-left:4px solid #B2312E}
+#club{background:radial-gradient(ellipse at 50% 50%,#274B3542,transparent 70%)}
+.club{border:2px dashed #B2312E;background:#1A3325;box-shadow:0 4px 18px rgba(0,0,0,.55);position:relative}
+.club:before{content:"HANDMADE • SHARED WITH JOY";display:block;letter-spacing:.17em;font-size:.65rem;font-weight:800;color:#E9C96B;margin-bottom:20px}
 #porch-post{padding:60px max(20px,calc((100% - 920px)/2));background:repeating-linear-gradient(0deg,#ffffff03 0 2px,#00000003 2px 4px),repeating-linear-gradient(90deg,#593725 0 2px,#66432f 2px 140px,#503322 140px 143px);border-top:8px solid #b28350;border-bottom:8px solid #b28350;box-shadow:inset 0 12px 25px #22160d44}
 #porch-post h2{color:#ffebc5}
 #porch-post .lead{color:#f1ddbb}
@@ -121,12 +129,13 @@ section p.lead{color:#765438}
 .porch-post-notes blockquote:before{content:"";position:absolute;width:36px;height:15px;top:-7px;left:calc(50% - 18px);background:#d4b17dc4;transform:rotate(-5deg)}
 .porch-post-sig{font:600 .82rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#814321;margin-top:15px}
 #porch-post iframe{display:block;margin:32px auto 0;background:#fffaf0;border-radius:12px!important}
-#porch-light .wrap{border:1px solid #ae916047;border-radius:12px;background:#fff8e6ab;padding:30px}
-#game,#creations{background:radial-gradient(ellipse at 5% 10%,#c5975140,transparent 60%),#ead9b6!important;border-block:1px solid #b28b5633}
-.banner{background:radial-gradient(ellipse at top left,#98613c,#472e24 75%);border:1px solid #bd925852;border-radius:12px}
+#porch-light .wrap{border:1px solid #3D5B4A;border-radius:12px;background:rgba(26,51,37,.65);padding:30px}
+#game,#creations{background:radial-gradient(ellipse at 5% 10%,#274B3540,transparent 60%),#3A1A12!important;border-block:1px solid #3D5B4A33}
+.banner{background:#203825;border:2px solid #B2312E;border-radius:20px}
 .banner+.banner{margin-top:24px}
-footer{background:#39271f;border-top:5px solid #ad7746;padding:38px 20px;margin:0}
-.falling-leaves{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+footer{background:#09130C;border-top:5px solid #B2312E;padding:38px 20px;margin:0}
+.autumn-scene{display:none}
+.falling-leaves{display:none}
 .falling-leaves i{position:absolute;top:-35px;left:var(--x);width:18px;height:11px;border-radius:2px 85% 2px 85%;background:var(--leaf);animation:leaf-fall var(--duration) linear infinite;animation-delay:var(--delay);opacity:0}
 @keyframes leaf-fall{0%{transform:translate(0,-20px) rotate(0);opacity:0}10%,80%{opacity:.65}50%{transform:translate(45px,300px) rotate(160deg)}100%{transform:translate(-35px,650px) rotate(340deg);opacity:0}}
 .lantern-light{animation:porch-glow 5s ease-in-out infinite}
@@ -179,7 +188,8 @@ footer{background:#39271f;border-top:5px solid #ad7746;padding:38px 20px;margin:
 <g fill="#bd7035"><path d="M320 594q15-18 30-3q-14 18-30 3M1100 576q15-18 30-3q-14 18-30 3M1020 620q15-18 30-3q-14 18-30 3"/></g>
 </svg><div class="falling-leaves" aria-hidden="true"><i style="--x:8%;--duration:13s;--delay:-0s;--leaf:#a75025"></i><i style="--x:22%;--duration:15s;--delay:-3s;--leaf:#c38c35"></i><i style="--x:36%;--duration:17s;--delay:-6s;--leaf:#8e5929"></i><i style="--x:50%;--duration:19s;--delay:-9s;--leaf:#a75025"></i><i style="--x:64%;--duration:21s;--delay:-12s;--leaf:#c38c35"></i><i style="--x:78%;--duration:23s;--delay:-15s;--leaf:#8e5929"></i><i style="--x:92%;--duration:25s;--delay:-18s;--leaf:#a75025"></i></div>
   <div class="wrap">
-    <p class="season-label">A little creativity. A lot to be thankful for.</p>
+    <div style="font-size:2.2rem; margin-bottom:8px;">🎄 ❄️ 🎁</div>
+    <p class="season-label">A little creativity. A lot of Christmas cheer.</p>
 <h1>Twisted <span>Creations</span></h1>
     <p class="tag">Books, music, games &amp; handmade 3D prints — all from one workbench.</p>
     <a class="btn" href="#books">Browse the Books</a>
@@ -308,7 +318,7 @@ footer{background:#39271f;border-top:5px solid #ad7746;padding:38px 20px;margin:
   </div>
 </section>
 
-<p style="text-align:center;max-width:640px;margin:0 auto 12px;">Out now — Bramble Bear and the Busy Little Bee, the second Bramble book.</p> <p style="text-align:center;margin:0 auto 28px;"><a class="btn" href="https://a.co/d/0fMBULCi" target="_blank" rel="noopener">Buy on Amazon</a></p> <section id="game" style="background:#EFD9A4;">
+<p style="text-align:center;max-width:640px;margin:0 auto 12px;">Out now — Bramble Bear and the Busy Little Bee, the second Bramble book.</p> <p style="text-align:center;margin:0 auto 28px;"><a class="btn" href="https://a.co/d/0fMBULCi" target="_blank" rel="noopener">Buy on Amazon</a></p> <section id="game" style="background:#3A1A12;">
   <div class="wrap">
   <h2>Play the Games</h2>
 <p class="lead">Two free browser games — no downloads, they play on phones, tablets, and computers.</p>
@@ -360,7 +370,7 @@ footer{background:#39271f;border-top:5px solid #ad7746;padding:38px 20px;margin:
   </div>
 </section>
 
-<section id="creations" style="background:#EFD9A4;">   <div class="wrap">     <h2>Creations</h2>     <p class="lead">Handmade 3D prints from the workshop — some are given away every month.</p>     <div class="card">       <img src="assets/dilly-thanksgiving-trio.jpg" alt="Pilgrim, Turkey, and Harvest Dilly for Thanksgiving 2026" style="aspect-ratio:auto;">       <div class="body">         <span class="pill soon">✨ Coming Soon</span>         <h3>Thanksgiving Dilly Keychains</h3>         <p>Pilgrim, Turkey, and Harvest Dilly — the same Thanksgiving skins from Dill Dash, coming as keychains. Swipe through them below.</p>         <a class="btn" href="https://thebeast02.github.io/twisted-creations/Dilly-DillDash.html" target="_blank" rel="noopener">Play as Dilly</a>       </div>     </div>     <p style="text-align:center; margin-top:22px;">Swipe left or right to see each Dilly →</p>     <div style="display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; padding-bottom:10px; margin-top:10px;">       <div class="card" style="min-width:280px; max-width:340px; flex:0 0 85%; scroll-snap-align:start;">         <img class="square" src="assets/dilly-pilgrim-running.jpg" alt="Pilgrim Dilly running with a pumpkin">         <div class="body">           <span class="pill soon">✨ Coming Soon</span>           <h3>Pilgrim Dilly</h3>           <p>Level 4 — Pumpkin Patch Dash. Running Pilgrim, pumpkin in hand.</p>         </div>       </div>       <div class="card" style="min-width:280px; max-width:340px; flex:0 0 85%; scroll-snap-align:start;">         <img class="square" src="assets/dilly-harvest-running.jpg" alt="Harvest Dilly running with a basket">         <div class="body">           <span class="pill soon">✨ Coming Soon</span>           <h3>Harvest Dilly</h3>           <p>Level 5 — Harvest Hustle. Straw hat, overalls, and a basket of pickles.</p>         </div>       </div>       <div class="card" style="min-width:280px; max-width:340px; flex:0 0 85%; scroll-snap-align:start;">         <img class="square" src="assets/dilly-turkey-running.jpg" alt="Turkey Dilly running with a feather fan">         <div class="body">           <span class="pill soon">✨ Coming Soon</span>           <h3>Turkey Dilly</h3>           <p>Level 6 — Turkey Trot Showdown. The big feather fan, ready to run.</p>         </div>       </div>     </div>     <h3 style="text-align:center; margin-top:32px;">Past Creations</h3>     <p class="lead" style="margin-bottom:16px;">Swipe through earlier prints — still part of the workshop story.</p>     <div style="display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; padding-bottom:10px;">       <div class="card" style="min-width:280px; max-width:340px; flex:0 0 85%; scroll-snap-align:start;">         <img class="square" src="assets/print-keychain.png" alt="Sam-Sam ghost keychain 3D print">         <div class="body">           <span class="pill giveaway">🎁 Giveaway</span>           <h3>Sam-Sam Ghost Keychain</h3>           <p>October's Giveaway Club prize — a spooky-cute ghost-pickle keychain, printed in full color.</p>           <a class="btn" href="#club">Enter the Giveaway</a>         </div>       </div>       <div class="card" style="min-width:280px; max-width:340px; flex:0 0 85%; scroll-snap-align:start;">         <img src="assets/print-wallart.jpg" alt="Haunted house HueForge wall art">         <div class="body">           <span class="pill display">🖼 Display</span>           <h3>Haunted House Wall Art</h3>           <p>A full-color HueForge scene — a haunted house under a night sky, printed layer by layer in filament.</p>           <p class="meta">Workshop showpiece</p>         </div>       </div>     </div>   </div> </section>
+<section id="creations" style="background:#3A1A12;">   <div class="wrap">     <h2>Creations</h2>     <p class="lead">Handmade 3D prints from the workshop — some are given away every month.</p>     <div class="card">       <img src="assets/dilly-thanksgiving-trio.jpg" alt="Pilgrim, Turkey, and Harvest Dilly for Thanksgiving 2026" style="aspect-ratio:auto;">       <div class="body">         <span class="pill soon">✨ Coming Soon</span>         <h3>Thanksgiving Dilly Keychains</h3>         <p>Pilgrim, Turkey, and Harvest Dilly — the same Thanksgiving skins from Dill Dash, coming as keychains. Swipe through them below.</p>         <a class="btn" href="https://thebeast02.github.io/twisted-creations/Dilly-DillDash.html" target="_blank" rel="noopener">Play as Dilly</a>       </div>     </div>     <p style="text-align:center; margin-top:22px;">Swipe left or right to see each Dilly →</p>     <div style="display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; padding-bottom:10px; margin-top:10px;">       <div class="card" style="min-width:280px; max-width:340px; flex:0 0 85%; scroll-snap-align:start;">         <img class="square" src="assets/dilly-pilgrim-running.jpg" alt="Pilgrim Dilly running with a pumpkin">         <div class="body">           <span class="pill soon">✨ Coming Soon</span>           <h3>Pilgrim Dilly</h3>           <p>Level 4 — Pumpkin Patch Dash. Running Pilgrim, pumpkin in hand.</p>         </div>       </div>       <div class="card" style="min-width:280px; max-width:340px; flex:0 0 85%; scroll-snap-align:start;">         <img class="square" src="assets/dilly-harvest-running.jpg" alt="Harvest Dilly running with a basket">         <div class="body">           <span class="pill soon">✨ Coming Soon</span>           <h3>Harvest Dilly</h3>           <p>Level 5 — Harvest Hustle. Straw hat, overalls, and a basket of pickles.</p>         </div>       </div>       <div class="card" style="min-width:280px; max-width:340px; flex:0 0 85%; scroll-snap-align:start;">         <img class="square" src="assets/dilly-turkey-running.jpg" alt="Turkey Dilly running with a feather fan">         <div class="body">           <span class="pill soon">✨ Coming Soon</span>           <h3>Turkey Dilly</h3>           <p>Level 6 — Turkey Trot Showdown. The big feather fan, ready to run.</p>         </div>       </div>     </div>     <h3 style="text-align:center; margin-top:32px;">Past Creations</h3>     <p class="lead" style="margin-bottom:16px;">Swipe through earlier prints — still part of the workshop story.</p>     <div style="display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; padding-bottom:10px;">       <div class="card" style="min-width:280px; max-width:340px; flex:0 0 85%; scroll-snap-align:start;">         <img class="square" src="assets/print-keychain.png" alt="Sam-Sam ghost keychain 3D print">         <div class="body">           <span class="pill giveaway">🎁 Giveaway</span>           <h3>Sam-Sam Ghost Keychain</h3>           <p>October's Giveaway Club prize — a spooky-cute ghost-pickle keychain, printed in full color.</p>           <a class="btn" href="#club">Enter the Giveaway</a>         </div>       </div>       <div class="card" style="min-width:280px; max-width:340px; flex:0 0 85%; scroll-snap-align:start;">         <img src="assets/print-wallart.jpg" alt="Haunted house HueForge wall art">         <div class="body">           <span class="pill display">🖼 Display</span>           <h3>Haunted House Wall Art</h3>           <p>A full-color HueForge scene — a haunted house under a night sky, printed layer by layer in filament.</p>           <p class="meta">Workshop showpiece</p>         </div>       </div>     </div>   </div> </section>
 
 
 <footer>
