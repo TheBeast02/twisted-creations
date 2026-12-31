@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI on the Porch — Twisted Creations</title>
+<meta name="description" content="Right tool. Free first. No hard sell. Aaron helps regular folks find the right AI tools for the job — free or on a budget.">
+<style>
+  :root{--cream:#FFF9F0;--cream2:#FFFDF5;--honey:#7A4A14;--honey-dark:#5C370E;--ink:#3B2A1A;--pumpkin:#E8833A;--pumpkin-dark:#C96A24;--green:#3E6B34;--shadow:0 4px 18px rgba(90,55,14,.12);}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--honey-dark);line-height:1.25;}
+  a{color:var(--honey);}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px;}
+  nav{position:sticky;top:0;background:rgba(255,249,240,.96);border-bottom:2px solid #F0E2C8;}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:10px 20px;}
+  .brand{font-family:Georgia,serif;font-weight:bold;font-size:1.2rem;color:var(--honey-dark);text-decoration:none;}
+  .brand span{color:var(--pumpkin);}
+  nav a.home{font-size:.9rem;font-weight:600;text-decoration:none;}
+  .hero{text-align:center;padding:52px 20px 40px;background:radial-gradient(ellipse at 50% 0%,#FCEFD9 0%,var(--cream) 70%);}
+  .hero .chair{font-size:2.2rem;}
+  .hero h1{font-size:2.5rem;margin:6px 0;}
+  .hero h1 span{color:var(--pumpkin);}
+  .hero p.tag{font-size:1.15rem;color:var(--honey);font-weight:600;}
+  .hero p.sub{max-width:560px;margin:14px auto 22px;color:#5a4632;}
+  .btn{display:inline-block;background:var(--pumpkin);color:#fff!important;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:14px;font-size:1.05rem;box-shadow:0 4px 0 var(--pumpkin-dark);margin:6px;border:0;cursor:pointer;font-family:inherit;}
+  .btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--pumpkin-dark);}
+  .btn.ghost{background:var(--cream2);color:var(--honey-dark)!important;box-shadow:0 4px 0 #E4D3B3;border:2px solid #EAD9B8;}
+  section{padding:36px 0;}
+  section h2{font-size:1.8rem;text-align:center;margin-bottom:8px;}
+  p.lead{text-align:center;color:var(--honey);max-width:600px;margin:0 auto 24px;}
+  .card{background:var(--cream2);border:1px solid #F0E4CB;border-radius:18px;box-shadow:var(--shadow);padding:24px;margin-bottom:18px;}
+  .card h3{margin-bottom:8px;}
+  .card p,.card li{color:#5a4632;font-size:.98rem;}
+  .steps{display:grid;gap:16px;}
+  @media(min-width:700px){.steps{grid-template-columns:repeat(3,1fr);}}
+  .step .num{display:inline-block;background:var(--pumpkin);color:#fff;font-weight:800;border-radius:999px;width:32px;height:32px;line-height:32px;text-align:center;margin-bottom:10px;}
+  .chest{text-align:center;font-size:1.1rem;color:var(--honey-dark);font-family:Georgia,serif;}
+  .tools{text-align:center;color:#5a4632;margin-top:12px;}
+  .proof{text-align:center;color:#5a4632;margin-top:10px;font-size:.95rem;}
+  .workorder{background:#fff;border:2px dashed #E4C98F;border-radius:14px;padding:22px;font-size:.96rem;}
+  .workorder h3{text-align:center;margin-bottom:4px;}
+  .workorder .tag{text-align:center;color:var(--honey);font-style:italic;margin-bottom:16px;}
+  .workorder p{margin-bottom:10px;color:#4a3826;}
+  .workorder ul{padding-left:20px;margin-bottom:10px;color:#4a3826;}
+  .prompt{background:var(--cream);border-left:4px solid var(--pumpkin);padding:12px 14px;border-radius:0 10px 10px 0;font-style:italic;}
+  textarea{width:100%;min-height:170px;border:2px solid #EAD9B8;border-radius:14px;padding:14px;font:inherit;font-size:.95rem;background:#fff;color:var(--ink);}
+  details{background:var(--cream2);border:1px solid #F0E4CB;border-radius:14px;padding:16px 20px;margin-bottom:12px;}
+  summary{font-weight:700;color:var(--honey-dark);cursor:pointer;}
+  details p{margin-top:8px;color:#5a4632;}
+  .proofgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+  @media(min-width:700px){.proofgrid{grid-template-columns:repeat(4,1fr);}}
+  .proof{background:var(--cream2);border:1px solid #F0E4CB;border-radius:16px;box-shadow:var(--shadow);overflow:hidden;text-align:center;padding-bottom:12px;}
+  .proof img{width:100%;height:150px;object-fit:contain;background:#fff8e6;display:block;}
+  .proof h3{font-size:1rem;margin:10px 8px 2px;}
+  .proof p{font-size:.82rem;color:#8a6f4d;padding:0 8px;}
+  .jobgrid{display:grid;gap:16px;margin-bottom:20px;}
+  @media(min-width:700px){.jobgrid{grid-template-columns:1fr 1fr;align-items:start;}}
+  .ask{background:#fff;border:1px solid #F0E4CB;border-radius:18px;box-shadow:var(--shadow);padding:22px;}
+  .ask .crown{font-size:2.4rem;text-align:center;}
+  .ask h3{text-align:center;margin:6px 0 10px;}
+  .ask p{color:#5a4632;}
+  .ask .bubble{background:var(--cream);border-radius:14px;padding:12px 14px;font-style:italic;margin-top:12px;}
+  .jobclip{text-align:center;}
+  .jobclip video{width:min(100%,340px);border-radius:18px;box-shadow:var(--shadow);background:#000;}
+  .jobclip p{color:#8a6f4d;font-size:.88rem;margin-top:8px;}
+  footer{text-align:center;padding:30px 20px 46px;color:#8a6f4d;font-size:.9rem;}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="https://thetwistedporch.com/">Twisted <span>Creations</span></a>
+  <a class="home" href="https://thetwistedporch.com/">← Home</a>
+</div></nav>
+
+<header class="hero">
+  <div class="chair">🪑</div>
+  <h1>AI on the <span>Porch</span></h1>
+  <p class="tag">Right tool. Free first. No hard sell.</p>
+  <p class="sub">Pull up a chair. Tell Aaron what you want to make, and he'll tell you which AI tools actually do that job — free if possible, budget if it earns its keep — and which subscriptions to leave on the shelf.</p>
+  <a class="btn" href="#ask">Ask for a work order</a>
+  <a class="btn ghost" href="#sample">See a sample</a>
+</header>
+
+<section><div class="wrap">
+  <h2>Sound familiar?</h2>
+  <p class="lead">You want to make a video, a song, a picture, a book — and every tool on the internet wants $20 a month. Half of them do the same job. Some free ones are traps. So you either overspend, or you give up.</p>
+  <p class="lead"><strong>That's the job we do here.</strong> We work with 15–20 tools so you only have to learn 2 or 3. Get stuck, and we've probably hit that wall before — ask.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="card step"><span class="num">1</span><h3>Tell us the job</h3><p>Six quick questions below: what you want to make, who it's for, phone or computer, your budget, one-time or weekly.</p></div>
+    <div class="card step"><span class="num">2</span><h3>Get a work order</h3><p>One short page: the right 2–3 tools, total cost up front, what <em>not</em> to buy, three steps with a first prompt you can copy and paste, and the traps to watch for.</p></div>
+    <div class="card step"><span class="num">3</span><h3>Make it free first</h3><p>Run the 7-day test before you pay anybody. One follow-up is included — send a screenshot if you get stuck.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>The tool chest</h2>
+  <div class="card">
+    <p class="chest">We work with 15–20 tools so you only have to learn 2 or 3.</p>
+    <p class="tools">Muse · ChatGPT · Suno · Fish Audio · Audio8 · CapCut · Gemini / Nano Banana · Kling · Hailuo · and the publishing tools around them</p>
+    <p class="proof">That chest made two albums (<em>Memphis &amp; Mercy</em>, <em>Delta Blues Stomp</em>), the Bramble children's books, browser games, and weekly archive-film episodes — mostly on free or near-free tiers. We know which free tiers are real, which ones watermark everything, and which "free" voice clones are public for anyone to use. That's the advice you're getting.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Made on the Porch</h2>
+  <p class="lead">Not theory — finished work, made with the tools in the chest, mostly on free or near-free tiers.</p>
+  <div class="proofgrid">
+    <div class="proof"><img src="assets/book-busy-little-bee-cover.jpg" alt="Bramble Bear and the Busy Little Bee book cover" loading="lazy"><h3>The Bramble Books</h3><p>Writing, art &amp; Amazon KDP</p></div>
+    <div class="proof"><img src="assets/memphis-and-mercy-cover.jpg" alt="Memphis and Mercy album cover" loading="lazy"><h3>Memphis &amp; Mercy</h3><p>Songs with Suno, out via DistroKid</p></div>
+    <div class="proof"><img src="assets/delta-blues-stomp-cover.jpg" alt="Delta Blues Stomp album cover" loading="lazy"><h3>Delta Blues Stomp</h3><p>Second album, same chest</p></div>
+    <div class="proof"><img src="assets/dilly-turkey-running.jpg" alt="Dilly the pickle character from the Dill Dash game" loading="lazy"><h3>Games &amp; Videos</h3><p>Browser games, archive-film episodes, cloned-voice narration</p></div>
+  </div>
+  <p class="proof" style="margin-top:14px;">Your job doesn't need all of that. It needs the right 2 or 3 tools — that's the work order.</p>
+</div></section>
+
+<section id="sample"><div class="wrap">
+  <h2>First job off the porch</h2>
+  <p class="lead">A man at Aaron's work asked how to make a funny video of himself as a king. Same afternoon, he had the king on his throne — and Aaron riding in as the white knight to answer the summons.</p>
+  <div class="jobgrid">
+    <div class="ask">
+      <div class="crown">👑</div>
+      <h3>The ask</h3>
+      <p>He sent a clip of the kind of video he wanted — a king on a throne, speaking to his court — and a photo of himself.</p>
+      <p class="bubble">"Can you make me into that king?"</p>
+      <p style="margin-top:12px;">The work order below is the answer: which tools, what they cost, what not to buy, and the exact first prompt.</p>
+    </div>
+    <div class="jobclip">
+      <video controls preload="none" poster="assets/white-knight.jpg" src="assets/white-knight-clip.mp4"></video>
+      <p>Aaron answers the summons — the white knight rides in. Made the same afternoon, $0 in new subscriptions.</p>
+    </div>
+  </div>
+  <div class="workorder">
+    <h3>Work Order #001</h3>
+    <p class="tag">Right tool. Free first. No hard sell.</p>
+    <p><strong>JOB:</strong> Funny short videos of me as a king, for Facebook. Phone only, never done this.<br>
+    <strong>VERDICT:</strong> 2 tools, start at $0.</p>
+    <p><strong>TOOLS</strong></p>
+    <ul>
+      <li><strong>Muse (free)</strong> — photo in, character video with subtitles out.</li>
+      <li><strong>CapCut (free)</strong> — trim, typed captions, export vertical. Avoid anything marked "Pro."</li>
+    </ul>
+    <p><strong>DON'T BUY:</strong> CapCut Pro ($19.99/mo) for one caption line. Any studio-tier video plan. A voice-clone subscription — some free clones are public, anyone could use your voice.</p>
+    <p><strong>3 STEPS</strong></p>
+    <ul>
+      <li>Clean photo: straight-on, good light, nothing covering your mouth. The photo is 80% of the likeness.</li>
+      <li>Paste this with the photo:</li>
+    </ul>
+    <p class="prompt">"Make me a king on a throne, face recognizable. Short vertical video, slow push-in, I say: 'Bring me the keeper of the pickles.' Subtitles, dramatic music, under 15 seconds."</p>
+    <ul><li>Finish in CapCut free, export 1080×1920. One line only — long speeches garble.</li></ul>
+    <p><strong>7-DAY TEST:</strong> Make 3 free, post the best. Making one weekly and hitting limits? Then one budget tool (~$8.80/mo) earns its keep. Otherwise you saved $105+/year.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What it costs</h2>
+  <div class="card">
+    <p>Your first work order is <strong>free</strong>. No card, no pitch. The trade is simple:</p>
+    <ul style="padding-left:20px;margin-top:10px;">
+      <li>Join <a href="https://thetwistedporch.com/#club">the Club</a> — free to join — so we can send it to you and keep in touch.</li>
+      <li>Post what you make and tag the Twisted Porch.</li>
+      <li>Know somebody else who wants to make something? Send them our way.</li>
+    </ul>
+    <p style="margin-top:10px;">Aaron takes a few work orders a month, picking jobs he can genuinely help with. If the porch is full, the Club is the waitlist.</p>
+  </div>
+</div></section>
+
+<section id="ask"><div class="wrap">
+  <h2>Ask for yours</h2>
+  <p class="lead">Copy these six questions, fill in your answers, and send them to Aaron — then join the Club so he can send your work order back.</p>
+  <textarea id="intake" readonly>AI on the Porch — my job:
+1. What I want to make:
+2. Who it's for (fun / family / business):
+3. Phone or computer (which kind):
+4. Budget per month ($0 / under $20 / whatever it takes):
+5. One-time, or something I'll do every week:
+6. Permission: Aaron may show what we make on AI on the Porch (yes with my name / yes anonymous / no):</textarea>
+  <p style="text-align:center;margin-top:14px;">
+    <button class="btn" onclick="copyIntake()">Copy the questions</button>
+    <a class="btn ghost" href="https://thetwistedporch.com/#club">Join the Club — free</a>
+  </p>
+  <p id="copied" style="text-align:center;color:var(--green);font-weight:700;"></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Fair questions</h2>
+  <details><summary>What if I get stuck?</summary><p>One follow-up is included with every work order. Send a screenshot of where you're stuck — we've probably hit that wall before. If you need more help than that, just ask Aaron and you'll work something out.</p></details>
+  <details><summary>Can you just make it for me?</summary><p>Sometimes, yes — ask. The work order teaches you the tools so you can make the next one yourself, but if you'd rather Aaron just make the thing, that's a conversation, not a sales pitch.</p></details>
+  <details><summary>Is my photo or voice safe?</summary><p>Only use faces and voices you have permission for — your own, or someone who said yes. Your work order will flag the traps, including free voice clones that are public for anyone to use.</p></details>
+  <details><summary>Do you get paid by the tool companies?</summary><p>Sometimes a link earns Aaron referral credit — like a Muse invite — and he'll say so plainly when it does. The free route is always listed first, and the don't-buy list is the whole point.</p></details>
+</div></section>
+
+<footer>
+  <p>🪑 AI on the Porch — from the Twisted Porch</p>
+  <p><a href="https://thetwistedporch.com/">Back to Twisted Creations</a> · <a href="https://thetwistedporch.com/#club">Join the Club</a></p>
+</footer>
+
+<script>
+function copyIntake(){
+  var t=document.getElementById('intake');
+  t.select(); t.setSelectionRange(0,99999);
+  function done(){document.getElementById('copied').textContent='Copied — paste it in a message to Aaron.';}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,function(){document.execCommand('copy');done();});}
+  else{document.execCommand('copy');done();}
+}
+</script>
+</body>
+</html>
