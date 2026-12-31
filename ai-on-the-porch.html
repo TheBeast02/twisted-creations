@@ -178,19 +178,13 @@
 
 <section id="ask"><div class="wrap">
   <h2>Ask for yours</h2>
-  <p class="lead">Copy these six questions, fill in your answers, and send them to Aaron — then join the Club so he can send your work order back.</p>
-  <textarea id="intake" readonly>AI on the Porch — my job:
-1. What I want to make:
-2. Who it's for (fun / family / business):
-3. Phone or computer (which kind):
-4. Budget per month ($0 / under $20 / whatever it takes):
-5. One-time, or something I'll do every week:
-6. Permission: Aaron may show what we make on AI on the Porch (yes with my name / yes anonymous / no):</textarea>
+  <p class="lead">Answer six quick questions and send them straight to Aaron — then join the Club so he can send your work order back. Your first work order is free.</p>
   <p style="text-align:center;margin-top:14px;">
-    <button class="btn" onclick="copyIntake()">Copy the questions</button>
+    <a class="btn" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAYAANZQd1pUOE1ZNlFOVFNGWEpMWlVDV1A1UkE4TjZWSi4u" target="_blank" rel="noopener">Send my work-order request</a>
+  </p>
+  <p style="text-align:center;margin-top:8px;">
     <a class="btn ghost" href="https://thetwistedporch.com/#club">Join the Club — free</a>
   </p>
-  <p id="copied" style="text-align:center;color:var(--green);font-weight:700;"></p>
 </div></section>
 
 <section><div class="wrap">
@@ -206,14 +200,5 @@
   <p><a href="https://thetwistedporch.com/">Back to Twisted Creations</a> · <a href="https://thetwistedporch.com/#club">Join the Club</a></p>
 </footer>
 
-<script>
-function copyIntake(){
-  var t=document.getElementById('intake');
-  t.select(); t.setSelectionRange(0,99999);
-  function done(){document.getElementById('copied').textContent='Copied — paste it in a message to Aaron.';}
-  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,function(){document.execCommand('copy');done();});}
-  else{document.execCommand('copy');done();}
-}
-</script>
 </body>
 </html>
